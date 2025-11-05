@@ -3,7 +3,7 @@ from typing import Optional
 
 
 class Product(BaseModel):
-    id:int
+    id: int | None = None   # ✅ make optional for creationid:int
     name:str
     description:str
     price:float
